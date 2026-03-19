@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jewellery Store — Fine Pieces</title>
+    <meta name="description" content="Browse rings, necklaces, bracelets, and new arrivals." />
+    <meta property="og:title" content="Jewellery Store — Fine Pieces" />
+    <meta property="og:description" content="Browse rings, necklaces, bracelets, and new arrivals." />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="./assets/styles.css" />
+    <script>
+      window.tailwind = {
+        theme: {
+          extend: {
+            boxShadow: {
+              soft: '0 10px 25px -15px rgba(2, 6, 23, 0.25)'
+            }
+          }
+        }
+      }
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="min-h-screen bg-slate-50 text-slate-900">
+    <header class="sticky top-0 z-30 border-b border-slate-200 bg-white/90 backdrop-blur">
+      <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
+        <a href="./index.html" class="flex items-center gap-2 rounded-lg px-2 py-1 focus:outline-none focus:ring-2 focus:ring-amber-500">
+          <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-amber-600 text-sm font-semibold text-white">JS</span>
+          <span class="text-sm font-semibold tracking-wide">Jewellery Store</span>
+        </a>
+
+        <nav class="flex items-center gap-2 text-sm">
+          <a href="./index.html" class="rounded-lg px-3 py-2 text-slate-700 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-amber-500">Home</a>
+          <a
+            href="./cart.html"
+            data-cart-link
+            aria-label="Cart"
+            class="relative inline-flex items-center gap-2 rounded-lg px-3 py-2 text-slate-700 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-amber-500"
+          >
+            <span>Cart</span>
+            <span
+              data-cart-badge
+              class="hidden min-w-5 rounded-full bg-amber-600 px-1.5 py-0.5 text-center text-xs font-semibold leading-none text-white"
+              >0</span
+            >
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="mx-auto max-w-6xl px-4 py-8">
+        <div class="grid gap-6 rounded-2xl border border-slate-200 bg-white p-6 shadow-soft lg:grid-cols-2 lg:items-center">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-widest text-amber-700">Fine pieces, everyday</p>
+            <h1 class="mt-2 text-3xl font-semibold tracking-tight text-slate-900">Jewellery that feels personal</h1>
+            <p class="mt-3 max-w-prose text-sm leading-6 text-slate-600">
+              Browse a curated selection of rings, necklaces, bracelets, and earrings. Filter by material, set your budget, and
+              build a cart in seconds.
+            </p>
+            <div class="mt-5 flex flex-wrap items-center gap-3">
+              <button
+                id="shopBtn"
+                type="button"
+                class="rounded-xl bg-amber-600 px-4 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-amber-700 focus:outline-none focus:ring-2 focus:ring-amber-500"
+              >
+                Shop Best Sellers
+              </button>
+              <a
+                href="./cart.html"
+                class="rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-slate-900 hover:bg-slate-50 focus:outline-none focus:ring-2 focus:ring-amber-500"
+                >Go to Cart</a>
+            </div>
+            <div id="featuredRow" class="mt-5 flex flex-wrap gap-2"></div>
+          </div>
+          <div class="relative overflow-hidden rounded-2xl border border-slate-200 bg-slate-100">
+            <img
+              class="h-64 w-full object-cover lg:h-80"
+              alt="Jewellery lifestyle"
+              src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=modern%20minimal%20jewelry%20flatlay%20on%20light%20stone%20surface%2C%20gold%20rings%20and%20silver%20necklace%2C%20soft%20natural%20light%2C%20editorial%20photography%2C%20clean%20composition%2C%20high%20detail&image_size=landscape_4_3"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section id="catalog" class="mx-auto max-w-6xl px-4 pb-10">
+        <div class="rounded-2xl border border-slate-200 bg-white p-4 shadow-soft">
+          <div class="flex flex-col gap-3 lg:flex-row lg:items-end lg:justify-between">
+            <div class="grid flex-1 gap-3 md:grid-cols-2 lg:grid-cols-5">
+              <label class="block">
+                <span class="text-xs font-semibold text-slate-700">Search</span>
+                <input
+                  id="search"
+                  type="search"
+                  placeholder="Search products..."
+                  class="mt-1 w-full rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-amber-500"
+                />
+              </label>
+              <label class="block">
+                <span class="text-xs font-semibold text-slate-700">Category</span>
+                <select
+                  id="category"
+                  class="mt-1 w-full rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-amber-500"
+                ></select>
+              </label>
+              <label class="block">
+                <span class="text-xs font-semibold text-slate-700">Material</span>
+                <select
+                  id="material"
+                  class="mt-1 w-full rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-amber-500"
+                ></select>
+              </label>
+              <label class="block">
+                <span class="text-xs font-semibold text-slate-700">Min price</span>
+                <input
+                  id="minPrice"
+                  type="number"
+                  inputmode="decimal"
+                  min="0"
+                  placeholder="0"
+                  class="mt-1 w-full rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-amber-500"
+                />
+              </label>
+              <label class="block">
+                <span class="text-xs font-semibold text-slate-700">Max price</span>
+                <input
+                  id="maxPrice"
+                  type="number"
+                  inputmode="decimal"
+                  min="0"
+                  placeholder="200"
+                  class="mt-1 w-full rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-amber-500"
+                />
+              </label>
+            </div>
+
+            <div class="flex flex-wrap items-end gap-3">
+              <label class="block">
+                <span class="text-xs font-semibold text-slate-700">Sort</span>
+                <select
+                  id="sort"
+                  class="mt-1 w-full rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-amber-500"
+                >
+                  <option value="newest">Newest</option>
+                  <option value="price_asc">Price: Low → High</option>
+                  <option value="price_desc">Price: High → Low</option>
+                </select>
+              </label>
+
+              <button
+                id="clearFilters"
+                type="button"
+                class="rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-sm font-semibold text-slate-900 hover:bg-slate-50 focus:outline-none focus:ring-2 focus:ring-amber-500"
+              >
+                Clear
+              </button>
+            </div>
+          </div>
+
+          <div class="mt-5">
+            <div id="skeleton" class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4"></div>
+            <div id="productGrid" class="hidden grid gap-4 sm:grid-cols-2 lg:grid-cols-4"></div>
+
+            <div id="emptyState" class="hidden rounded-2xl border border-dashed border-slate-200 p-8 text-center">
+              <p class="text-sm font-semibold text-slate-900">No results</p>
+              <p class="mt-1 text-sm text-slate-600">Try adjusting your search or clearing filters.</p>
+              <button
+                id="emptyClear"
+                type="button"
+                class="mt-4 rounded-xl bg-amber-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-amber-700 focus:outline-none focus:ring-2 focus:ring-amber-500"
+              >
+                Clear filters
+              </button>
+            </div>
+
+            <div id="errorState" class="hidden rounded-2xl border border-rose-200 bg-rose-50 p-4">
+              <p class="text-sm font-semibold text-rose-800">Couldn’t load products</p>
+              <p class="mt-1 text-sm text-rose-700">Make sure you’re running a local server so `products.json` can load.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-slate-200 bg-white">
+      <div class="mx-auto grid max-w-6xl gap-6 px-4 py-10 md:grid-cols-3">
+        <div>
+          <p class="text-sm font-semibold">Shipping & Returns</p>
+          <p class="mt-2 text-sm text-slate-600">Flat-rate shipping and simple returns. This demo simulates checkout.</p>
+        </div>
+        <div>
+          <p class="text-sm font-semibold">Contact</p>
+          <p class="mt-2 text-sm text-slate-600">hello@example.com</p>
+        </div>
+        <div>
+          <p class="text-sm font-semibold">Social</p>
+          <p class="mt-2 text-sm text-slate-600">Instagram · TikTok · Pinterest</p>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="./assets/js/index.js"></script>
+  </body>
+</html>
+

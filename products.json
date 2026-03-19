@@ -1,0 +1,183 @@
+[
+  {
+    "id": "ring-aurora-solitaire",
+    "name": "Aurora Solitaire Ring",
+    "price": 129.0,
+    "currency": "USD",
+    "images": [
+      "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=studio%20product%20photo%20of%20a%20minimal%20gold%20solitaire%20ring%20with%20a%20clear%20gemstone%2C%20white%20seamless%20background%2C%20softbox%20lighting%2C%20ultra%20sharp%2C%20high%20end%20jewelry%20photography%2C%20clean%20reflections%2C%2085mm%20lens&image_size=square_hd",
+      "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=lifestyle%20close%20up%20photo%20of%20a%20gold%20solitaire%20ring%20on%20a%20hand%2C%20warm%20natural%20light%2C%20soft%20bokeh%2C%20editorial%20jewelry%20photography%2C%20high%20detail&image_size=square_hd",
+      "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=macro%20detail%20shot%20of%20a%20gold%20solitaire%20ring%20setting%2C%20clear%20gemstone%20prongs%2C%20white%20background%2C%20high%20contrast%2C%20ultra%20sharp%20jewelry%20macro&image_size=square_hd"
+    ],
+    "category": "Rings",
+    "material": "Gold",
+    "description": "A timeless solitaire with a crisp sparkle and a slim, modern band.",
+    "options": ["US 5", "US 6", "US 7", "US 8"],
+    "createdAt": "2026-03-10T09:00:00.000Z",
+    "featured": true,
+    "tag": "New"
+  },
+  {
+    "id": "necklace-luna-pendant",
+    "name": "Luna Pendant Necklace",
+    "price": 89.0,
+    "currency": "USD",
+    "images": [
+      "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=studio%20product%20photo%20of%20a%20delicate%20silver%20pendant%20necklace%20with%20a%20small%20round%20moon%20pendant%2C%20white%20seamless%20background%2C%20soft%20shadows%2C%20high%20end%20jewelry%20photography&image_size=square_hd",
+      "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=editorial%20photo%20of%20a%20silver%20pendant%20necklace%20on%20a%20neutral%20linen%20fabric%2C%20soft%20daylight%2C%20minimal%20styling%2C%20clean%20composition&image_size=square_hd",
+      "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=macro%20close%20up%20of%20a%20silver%20moon%20pendant%20necklace%2C%20fine%20chain%20links%2C%20white%20background%2C%20ultra%20sharp%2C%20jewelry%20macro&image_size=square_hd"
+    ],
+    "category": "Necklaces",
+    "material": "Silver",
+    "description": "A light-catching moon pendant on a fine chain—easy to layer, easy to love.",
+    "options": ["16 in", "18 in", "20 in"],
+    "createdAt": "2026-02-22T09:00:00.000Z",
+    "featured": true,
+    "tag": "Bestseller"
+  },
+  {
+    "id": "bracelet-ember-chain",
+    "name": "Ember Chain Bracelet",
+    "price": 74.0,
+    "currency": "USD",
+    "images": [
+      "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=studio%20product%20photo%20of%20a%20rose%20gold%20chain%20bracelet%2C%20white%20background%2C%20soft%20reflections%2C%20luxury%20jewelry%20photography%2C%20clean%20shadow&image_size=square_hd",
+      "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=lifestyle%20photo%20of%20a%20rose%20gold%20chain%20bracelet%20on%20wrist%2C%20warm%20sunlight%2C%20soft%20bokeh%2C%20editorial%20style&image_size=square_hd",
+      "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=macro%20detail%20shot%20of%20rose%20gold%20chain%20links%2C%20white%20background%2C%20ultra%20sharp%2C%20jewelry%20macro&image_size=square_hd"
+    ],
+    "category": "Bracelets",
+    "material": "Rose Gold",
+    "description": "A sleek chain with a soft rose tone—perfect solo or stacked.",
+    "options": ["6.5 in", "7 in", "7.5 in"],
+    "createdAt": "2026-01-28T09:00:00.000Z",
+    "featured": false,
+    "tag": ""
+  },
+  {
+    "id": "earrings-stella-studs",
+    "name": "Stella Star Studs",
+    "price": 49.0,
+    "currency": "USD",
+    "images": [
+      "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=studio%20product%20photo%20of%20small%20gold%20star%20stud%20earrings%2C%20pair%20arranged%20symmetrically%2C%20white%20background%2C%20soft%20lighting%2C%20luxury%20jewelry%20photography&image_size=square_hd",
+      "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=lifestyle%20close%20up%20photo%20of%20gold%20star%20stud%20earrings%20on%20ear%2C%20warm%20natural%20light%2C%20soft%20bokeh%2C%20editorial%20jewelry%20photo&image_size=square_hd",
+      "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=macro%20detail%20of%20a%20gold%20star%20stud%20earring%2C%20polished%20surface%2C%20white%20background%2C%20ultra%20sharp%20macro&image_size=square_hd"
+    ],
+    "category": "Earrings",
+    "material": "Gold",
+    "description": "Tiny stars with a bright polish—an everyday pair with a little magic.",
+    "options": [],
+    "createdAt": "2025-12-14T09:00:00.000Z",
+    "featured": false,
+    "tag": ""
+  },
+  {
+    "id": "ring-violet-stack",
+    "name": "Violet Stack Ring",
+    "price": 59.0,
+    "currency": "USD",
+    "images": [
+      "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=studio%20product%20photo%20of%20a%20thin%20silver%20stacking%20ring%20with%20subtle%20texture%2C%20white%20seamless%20background%2C%20softbox%20lighting%2C%20high%20end%20jewelry%20photography&image_size=square_hd",
+      "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=lifestyle%20photo%20of%20multiple%20thin%20stacking%20rings%20on%20fingers%2C%20neutral%20background%2C%20soft%20daylight%2C%20editorial%20jewelry%20style&image_size=square_hd",
+      "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=macro%20detail%20shot%20of%20a%20textured%20silver%20ring%20band%2C%20white%20background%2C%20high%20detail%2C%20jewelry%20macro&image_size=square_hd"
+    ],
+    "category": "Rings",
+    "material": "Silver",
+    "description": "A slim textured band designed to stack, mix, and match.",
+    "options": ["US 5", "US 6", "US 7", "US 8"],
+    "createdAt": "2026-03-02T09:00:00.000Z",
+    "featured": true,
+    "tag": ""
+  },
+  {
+    "id": "necklace-orchid-lariat",
+    "name": "Orchid Lariat Necklace",
+    "price": 112.0,
+    "currency": "USD",
+    "images": [
+      "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=studio%20product%20photo%20of%20a%20minimal%20gold%20lariat%20necklace%20with%20two%20small%20drops%2C%20white%20background%2C%20soft%20shadow%2C%20luxury%20jewelry%20photography&image_size=square_hd",
+      "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=lifestyle%20photo%20of%20a%20gold%20lariat%20necklace%20on%20a%20model%2C%20soft%20studio%20light%2C%20neutral%20tones%2C%20fashion%20editorial%20jewelry&image_size=square_hd",
+      "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=macro%20detail%20shot%20of%20gold%20lariat%20necklace%20drop%20end%2C%20white%20background%2C%20ultra%20sharp%20jewelry%20macro&image_size=square_hd"
+    ],
+    "category": "Necklaces",
+    "material": "Gold",
+    "description": "A modern lariat silhouette that drapes elegantly and layers beautifully.",
+    "options": ["18 in"],
+    "createdAt": "2026-02-05T09:00:00.000Z",
+    "featured": false,
+    "tag": ""
+  },
+  {
+    "id": "bracelet-halo-bangle",
+    "name": "Halo Bangle",
+    "price": 98.0,
+    "currency": "USD",
+    "images": [
+      "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=studio%20product%20photo%20of%20a%20minimal%20platinum%20bangle%20bracelet%2C%20white%20seamless%20background%2C%20soft%20reflections%2C%20high%20end%20jewelry%20photo&image_size=square_hd",
+      "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=lifestyle%20photo%20of%20a%20minimal%20platinum%20bangle%20on%20wrist%2C%20cool%20natural%20light%2C%20soft%20bokeh%2C%20editorial%20jewelry%20photography&image_size=square_hd",
+      "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=macro%20detail%20shot%20of%20a%20polished%20platinum%20bangle%20surface%2C%20white%20background%2C%20high%20detail%2C%20jewelry%20macro&image_size=square_hd"
+    ],
+    "category": "Bracelets",
+    "material": "Platinum",
+    "description": "A clean, polished bangle with a premium weight and a refined shine.",
+    "options": ["Small", "Medium", "Large"],
+    "createdAt": "2025-11-11T09:00:00.000Z",
+    "featured": false,
+    "tag": ""
+  },
+  {
+    "id": "earrings-pearl-drop",
+    "name": "Pearl Drop Earrings",
+    "price": 79.0,
+    "currency": "USD",
+    "images": [
+      "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=studio%20product%20photo%20of%20elegant%20pearl%20drop%20earrings%20with%20silver%20hooks%2C%20white%20background%2C%20soft%20lighting%2C%20luxury%20jewelry%20photography&image_size=square_hd",
+      "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=lifestyle%20close%20up%20photo%20of%20pearl%20drop%20earrings%20on%20ear%2C%20soft%20daylight%2C%20neutral%20background%2C%20high%20detail%2C%20editorial&image_size=square_hd",
+      "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=macro%20detail%20shot%20of%20a%20pearl%20drop%20earring%20surface%20texture%2C%20white%20background%2C%20ultra%20sharp%20macro&image_size=square_hd"
+    ],
+    "category": "Earrings",
+    "material": "Silver",
+    "description": "Classic pearl drops with a minimal hook—easy elegance for day or night.",
+    "options": [],
+    "createdAt": "2026-01-03T09:00:00.000Z",
+    "featured": true,
+    "tag": ""
+  },
+  {
+    "id": "ring-comet-band",
+    "name": "Comet Band",
+    "price": 84.0,
+    "currency": "USD",
+    "images": [
+      "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=studio%20product%20photo%20of%20a%20minimal%20rose%20gold%20band%20ring%20with%20tiny%20sparkle%20stones%20set%20in%20a%20row%2C%20white%20background%2C%20soft%20shadow%2C%20luxury%20jewelry%20photo&image_size=square_hd",
+      "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=lifestyle%20photo%20of%20a%20rose%20gold%20band%20ring%20on%20hand%2C%20warm%20natural%20light%2C%20soft%20bokeh%2C%20editorial%20jewelry%20style&image_size=square_hd",
+      "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=macro%20detail%20shot%20of%20tiny%20stones%20set%20into%20a%20rose%20gold%20ring%20band%2C%20white%20background%2C%20ultra%20sharp%20jewelry%20macro&image_size=square_hd"
+    ],
+    "category": "Rings",
+    "material": "Rose Gold",
+    "description": "A softly sparkling band that pairs perfectly with stacks and solitaires.",
+    "options": ["US 5", "US 6", "US 7", "US 8"],
+    "createdAt": "2025-10-05T09:00:00.000Z",
+    "featured": false,
+    "tag": ""
+  },
+  {
+    "id": "necklace-sunbeam-chain",
+    "name": "Sunbeam Chain",
+    "price": 65.0,
+    "currency": "USD",
+    "images": [
+      "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=studio%20product%20photo%20of%20a%20minimal%20gold%20chain%20necklace%20no%20pendant%2C%20white%20background%2C%20soft%20lighting%2C%20high%20end%20jewelry%20photography&image_size=square_hd",
+      "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=editorial%20photo%20of%20a%20minimal%20gold%20chain%20necklace%20layered%20with%20other%20necklaces%2C%20neutral%20tones%2C%20soft%20daylight%2C%20fashion%20styling&image_size=square_hd",
+      "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=macro%20detail%20shot%20of%20fine%20gold%20chain%20links%2C%20white%20background%2C%20ultra%20sharp%2C%20jewelry%20macro&image_size=square_hd"
+    ],
+    "category": "Necklaces",
+    "material": "Gold",
+    "description": "A minimal chain designed for layering—lightweight, polished, and versatile.",
+    "options": ["16 in", "18 in", "20 in"],
+    "createdAt": "2025-09-09T09:00:00.000Z",
+    "featured": false,
+    "tag": ""
+  }
+]
+
